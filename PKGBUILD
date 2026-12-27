@@ -18,7 +18,7 @@ pkgver=3.4.3.r23.g646e043e4
 #   - postcfg: logging de comandos y sin Snapper para @home
 #   - configuración del ISO (branding corelinux, scripts, images, files,
 #     settings y .conf de los módulos) instalada en /etc/calamares
-pkgrel=6
+pkgrel=7
 _commit=98faefe92da10dbca1d9f36601d43ddae536177f
 pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')

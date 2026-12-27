@@ -1,7 +1,7 @@
 pkgbase = calamares-dev-v3
 	pkgdesc = Distribution-independent installer framework
 	pkgver = 3.4.3.r23.g646e043e4
-	pkgrel = 6
+	pkgrel = 7
 	url = https://github.com/archlatam/calamares
 	arch = i686
 	arch = x86_64
