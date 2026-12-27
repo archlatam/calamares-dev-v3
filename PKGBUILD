@@ -4,7 +4,7 @@
 
 pkgname=calamares-dev-v3
 pkgver=3.4.3.r23.g646e043e4
-# Fuente fijada en el commit de calamares-dev-v2 de Codeberg: todos los cambios
+# Fuente fijada en el commit de calamares en GitHub: todos los cambios
 # que antes venían como .patch ya están integrados en el código, así que este
 # paquete no aplica ningún parche.
 # El commit incluye, entre otros:
@@ -24,8 +24,9 @@ pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://github.com/archlatam/calamares"
 license=('GPL-3.0-or-later')
-conflicts=('calamares')
+conflicts=('calamares' 'calamares-dev-v2')
 provides=('calamares')
+options=('!debug')
 depends=(
   kconfig
   kcoreaddons
@@ -65,7 +66,7 @@ makedepends=(
 )
 
 # Fijamos el commit exacto: todo el código (incluidos los cambios que antes
-# venían en .patch) está en la rama calamares-dev-v2 de Codeberg.
+# venían en .patch) está en la rama calamares en GitHub.
 source=(
   git+https://github.com/archlatam/calamares.git#commit=${_commit}
   "calamares.desktop"

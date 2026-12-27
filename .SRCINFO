@@ -1,8 +1,8 @@
 pkgbase = calamares-dev-v3
 	pkgdesc = Distribution-independent installer framework
 	pkgver = 3.4.3.r23.g646e043e4
-	pkgrel = 1
-	url = https://codeberg.org/m4teo/calamares
+	pkgrel = 6
+	url = https://github.com/archlatam/calamares
 	arch = i686
 	arch = x86_64
 	license = GPL-3.0-or-later
@@ -41,7 +41,9 @@ pkgbase = calamares-dev-v3
 	depends = rsync
 	provides = calamares
 	conflicts = calamares
-	source = git+https://codeberg.org/m4teo/calamares.git#commit=646e043e4c9a82669650e573bcf20f212b4eb3c1
+	conflicts = calamares-dev-v2
+	options = !debug
+	source = git+https://github.com/archlatam/calamares.git#commit=98faefe92da10dbca1d9f36601d43ddae536177f
 	source = calamares.desktop
 	source = calamares_polkit
 	source = 49-nopasswd-calamares.rules
