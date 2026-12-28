@@ -19,7 +19,7 @@ pkgver=3.4.3.r23.g646e043e4
 #   - configuración del ISO (branding corelinux, scripts, images, files,
 #     settings y .conf de los módulos) instalada en /etc/calamares
 pkgrel=7
-_commit=98faefe92da10dbca1d9f36601d43ddae536177f
+_commit=4e37fda7a0a9f83d39b7b5b1fbd673208c3b826e
 pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://github.com/archlatam/calamares"
