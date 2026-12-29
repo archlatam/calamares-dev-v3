@@ -1,7 +1,7 @@
 pkgbase = calamares-dev-v3
 	pkgdesc = Distribution-independent installer framework
 	pkgver = 3.4.3.r23.g646e043e4
-	pkgrel = 7
+	pkgrel = 9
 	url = https://github.com/archlatam/calamares
 	arch = i686
 	arch = x86_64
@@ -43,7 +43,7 @@ pkgbase = calamares-dev-v3
 	conflicts = calamares
 	conflicts = calamares-dev-v2
 	options = !debug
-	source = git+https://github.com/archlatam/calamares.git#commit=98faefe92da10dbca1d9f36601d43ddae536177f
+	source = git+https://github.com/archlatam/calamares.git#commit=bcc149992bf3cfdaf6e9701ec551b09014f8ccc7
 	source = calamares.desktop
 	source = calamares_polkit
 	source = 49-nopasswd-calamares.rules

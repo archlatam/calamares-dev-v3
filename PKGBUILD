@@ -18,8 +18,10 @@ pkgver=3.4.3.r23.g646e043e4
 #   - postcfg: logging de comandos y sin Snapper para @home
 #   - configuración del ISO (branding corelinux, scripts, images, files,
 #     settings y .conf de los módulos) instalada en /etc/calamares
-pkgrel=7
-_commit=4e37fda7a0a9f83d39b7b5b1fbd673208c3b826e
+#   - branding actualizado (logo.png, welcome.png, background.png, banner.png,
+#     coreos-catppuccin.svg) y pacstrap.conf
+pkgrel=12
+_commit=6ffb17a7eecccdb8b1ef1a4b1b71e6fe37045696
 pkgdesc='Distribution-independent installer framework'
 arch=('i686' 'x86_64')
 url="https://github.com/archlatam/calamares"
